@@ -1,12 +1,12 @@
 {
-    "last_updated": "08/12/2026 à 01:18",
+    "last_updated": "08/12/2026 à 23:07",
     "videos": [
         {
             "title": "Meme Tonight",
             "video_url": "https://www.youtube.com/watch?v=qsupgsXpQg4",
             "thumbnail": "https://i.ytimg.com/vi/qsupgsXpQg4/hqdefault.jpg",
-            "views": "249 001",
-            "likes": "8 153",
+            "views": "280 237",
+            "likes": "8 626",
             "hashtags": [
                 "#SeanRii",
                 "#MemeTonight"
@@ -15,25 +15,119 @@
             "channel_title": "Sean Rii - Topic"
         },
         {
-            "title": "Spider-Man: Beyond the Spider-Verse - Official Trailer",
-            "video_url": "https://www.youtube.com/watch?v=pDFKv81BxFU",
-            "thumbnail": "https://i.ytimg.com/vi/pDFKv81BxFU/hqdefault.jpg",
-            "views": "5 368 280",
-            "likes": "161 802",
+            "title": "Godzilla x Kong: Supernova | Official Teaser Trailer",
+            "video_url": "https://www.youtube.com/watch?v=7-H5jiGZeTM",
+            "thumbnail": "https://i.ytimg.com/vi/7-H5jiGZeTM/hqdefault.jpg",
+            "views": "4 634 276",
+            "likes": "156 427",
             "hashtags": [
                 "#TrendingUS",
                 "#Viral",
                 "#Shorts"
             ],
-            "description": "You gotta make a choice. Or the choice makes you.",
-            "channel_title": "Sony Pictures Entertainment"
+            "description": "All reigns must end. #GodzillaxKong: Supernova hits theaters March 26.",
+            "channel_title": "Warner Bros."
+        },
+        {
+            "title": "PLAYROOMS",
+            "video_url": "https://www.youtube.com/watch?v=8SZsCqtGlzY",
+            "thumbnail": "https://i.ytimg.com/vi/8SZsCqtGlzY/hqdefault.jpg",
+            "views": "1 920 020",
+            "likes": "59 348",
+            "hashtags": [
+                "#markiplier",
+                "#backrooms",
+                "#playrooms",
+                "#schoolrooms",
+                "#poolrooms",
+                "#backroomsgame",
+                "#ballpit",
+                "#ballpitgame"
+            ],
+            "description": "Playrooms is the Backrooms if it was all a giant ball pit. Think Five Nights at Freddy's INTO THE PIT but backrooms instead. There's also the poolrooms, the schoolrooms, the droolrooms, etc, etc... It...",
+            "channel_title": "Markiplier"
+        },
+        {
+            "title": "Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2026 🎅 Christmas Songs Playlist",
+            "video_url": "https://www.youtube.com/watch?v=IawOmKGsgo8",
+            "thumbnail": "https://i.ytimg.com/vi/IawOmKGsgo8/hqdefault.jpg",
+            "views": "628 098",
+            "likes": "1 901",
+            "hashtags": [
+                "#topchristmassong",
+                "#christmassongs",
+                "#topchristmassongsofalltime",
+                "#top100christmassongsofalltime",
+                "#bestchristmassongsofalltime",
+                "#bestchristmassongs",
+                "#topchristmassongs",
+                "#top100christmassongs"
+            ],
+            "description": "# Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2026 🎅 Christmas Songs Playlist",
+            "channel_title": "Christmas Songs and Carols - Love to Sing"
+        },
+        {
+            "title": "Harry Potter and the Philosopher’s Stone | Official Final Trailer | HBO Max",
+            "video_url": "https://www.youtube.com/watch?v=5wUzpKCAD6k",
+            "thumbnail": "https://i.ytimg.com/vi/5wUzpKCAD6k/hqdefault.jpg",
+            "views": "3 118 362",
+            "likes": "49 761",
+            "hashtags": [
+                "#hbomax",
+                "#hbo",
+                "#hbooriginals",
+                "#hbotrailer",
+                "#newonhbo",
+                "#hbomaxoriginals",
+                "#hbomaxtrailer",
+                "#hbomaxteaser"
+            ],
+            "description": "Harry Potter’s here! ⚡️",
+            "channel_title": "HBO Max"
+        },
+        {
+            "title": "Machine Gun Kelly ft. Doe Boy - 06 Cleveland (Official Music Video)",
+            "video_url": "https://www.youtube.com/watch?v=mkUF-ZHpb-0",
+            "thumbnail": "https://i.ytimg.com/vi/mkUF-ZHpb-0/hqdefault.jpg",
+            "views": "100 732",
+            "likes": "9 457",
+            "hashtags": [
+                "#MachineGunKelly",
+                "#MGK",
+                "#DoeBoy",
+                "#DoeBoyFBG",
+                "#06Cleveland",
+                "#06Clevelandmusicvideo",
+                "#MachineGunKelly06Cleveland",
+                "#MGK06Cleveland"
+            ],
+            "description": "Watch the official music video for Machine Gun Kelly & Doe Boy's \"06 Cleveland\"",
+            "channel_title": "mgk"
+        },
+        {
+            "title": "Lord of Darkness | Character Reveal Trailer | Marvel Rivals",
+            "video_url": "https://www.youtube.com/watch?v=qYObbMEqybE",
+            "thumbnail": "https://i.ytimg.com/vi/qYObbMEqybE/hqdefault.jpg",
+            "views": "697 887",
+            "likes": "31 135",
+            "hashtags": [
+                "#marvel",
+                "#marvelrivals",
+                "#season11",
+                "#dracula",
+                "#pvp",
+                "#heroes",
+                "#hero"
+            ],
+            "description": "Dracula: All hail the King of Vampires. 🧛‍♂️  ",
+            "channel_title": "Marvel Rivals"
         },
         {
             "title": "Protecting the Tomb of the Minecraft Mafia",
             "video_url": "https://www.youtube.com/watch?v=XbNyc7Azh7A",
             "thumbnail": "https://i.ytimg.com/vi/XbNyc7Azh7A/hqdefault.jpg",
-            "views": "2 564 433",
-            "likes": "126 593",
+            "views": "5 663 126",
+            "likes": "166 646",
             "hashtags": [
                 "#minecraft",
                 "#flamefrags",
@@ -51,8 +145,8 @@
             "title": "Top 50 Christmas Songs of All Time 🎅 Best Christmas Hits 2027 🎄 Holiday Music Playlist",
             "video_url": "https://www.youtube.com/watch?v=ajM656h40L4",
             "thumbnail": "https://i.ytimg.com/vi/ajM656h40L4/hqdefault.jpg",
-            "views": "84 310",
-            "likes": "254",
+            "views": "275 691",
+            "likes": "580",
             "hashtags": [
                 "#bestchristmassongs",
                 "#christmassongs2027",
@@ -65,95 +159,6 @@
             ],
             "description": "🎄🎅 Celebrate the magic of the holiday season with Top 50 Christmas Songs of All Time! Enjoy the Best Christmas Songs Playlist 2027, featuring the greatest Christmas hits, timeless holiday classics, an...",
             "channel_title": "Snowlume Christmas Music"
-        },
-        {
-            "title": "\"Godzilla x Kong: Supernova | Teaser Trailer Tomorrow \"",
-            "video_url": "https://www.youtube.com/watch?v=OHL_fhyJGQk",
-            "thumbnail": "https://i.ytimg.com/vi/OHL_fhyJGQk/hqdefault.jpg",
-            "views": "871 185",
-            "likes": "28 558",
-            "hashtags": [
-                "#2027",
-                "#ComingSoon",
-                "#DanStevens",
-                "#DelroyLindo",
-                "#Film",
-                "#GodzillaxKong2",
-                "#GodzillaxKongSupernova",
-                "#GrantSputore"
-            ],
-            "description": "Brace for impact. The trailer for #GodzillaxKong: Supernova drops tomorrow. Join the countdown at the link in bio.",
-            "channel_title": "Warner Bros."
-        },
-        {
-            "title": "Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2026 🎅 Christmas Songs Playlist",
-            "video_url": "https://www.youtube.com/watch?v=IawOmKGsgo8",
-            "thumbnail": "https://i.ytimg.com/vi/IawOmKGsgo8/hqdefault.jpg",
-            "views": "66 472",
-            "likes": "332",
-            "hashtags": [
-                "#topchristmassong",
-                "#christmassongs",
-                "#topchristmassongsofalltime",
-                "#top100christmassongsofalltime",
-                "#bestchristmassongsofalltime",
-                "#bestchristmassongs",
-                "#topchristmassongs",
-                "#top100christmassongs"
-            ],
-            "description": "# Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2026 🎅 Christmas Songs Playlist",
-            "channel_title": "Christmas Songs and Carols - Love to Sing"
-        },
-        {
-            "title": "Season 6: Chasing Shadows Launch Trailer | Overwatch",
-            "video_url": "https://www.youtube.com/watch?v=WJd4WJZ39gw",
-            "thumbnail": "https://i.ytimg.com/vi/WJd4WJZ39gw/hqdefault.jpg",
-            "views": "435 325",
-            "likes": "15 417",
-            "hashtags": [
-                "#Overwatch2",
-                "#Overwatch"
-            ],
-            "description": "The snow's coming down and the clues are piling up in Season 6: Chasing Shadows.",
-            "channel_title": "PlayOverwatch"
-        },
-        {
-            "title": "PLAYROOMS",
-            "video_url": "https://www.youtube.com/watch?v=8SZsCqtGlzY",
-            "thumbnail": "https://i.ytimg.com/vi/8SZsCqtGlzY/hqdefault.jpg",
-            "views": "267 769",
-            "likes": "17 657",
-            "hashtags": [
-                "#markiplier",
-                "#backrooms",
-                "#playrooms",
-                "#schoolrooms",
-                "#poolrooms",
-                "#backroomsgame",
-                "#ballpit",
-                "#ballpitgame"
-            ],
-            "description": "Playrooms is the Backrooms if it was all a giant ball pit. Think Five Nights at Freddy's INTO THE PIT but backrooms instead. There's also the poolrooms, the schoolrooms, the droolrooms, etc, etc... It...",
-            "channel_title": "Markiplier"
-        },
-        {
-            "title": "Don Toliver - VOGUE (feat. Tame Impala & FKA twigs) [Official Video]",
-            "video_url": "https://www.youtube.com/watch?v=1QVc2oudTYU",
-            "thumbnail": "https://i.ytimg.com/vi/1QVc2oudTYU/hqdefault.jpg",
-            "views": "202 306",
-            "likes": "15 254",
-            "hashtags": [
-                "#dontoliver",
-                "#okIpullup",
-                "#afterparty",
-                "#DonToliverdonda",
-                "#cardigan",
-                "#cactusjack",
-                "#DonTolivernew",
-                "#dontolivertypebeat"
-            ],
-            "description": "DON TOLIVER - VOGUE [Official Video]",
-            "channel_title": "Don Toliver"
         }
     ]
 }
