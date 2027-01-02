@@ -1,12 +1,69 @@
 {
-    "last_updated": "02/01/2027 à 04:56",
+    "last_updated": "02/01/2027 à 17:54",
     "videos": [
+        {
+            "title": "Do You Love Me Like A Dog | Love & War | Alia Bhatt, Vicky Kaushal, Sanjay Leela Bhansali, Sunidhi C",
+            "video_url": "https://www.youtube.com/watch?v=QP9H4xAa4ro",
+            "thumbnail": "https://i.ytimg.com/vi/QP9H4xAa4ro/hqdefault.jpg",
+            "views": "17 533 685",
+            "likes": "86 957",
+            "hashtags": [
+                "#DoYouLoveMeLikeADog",
+                "#Dog",
+                "#dogaliabhatt",
+                "#dogaliabhattandvickykauhsal",
+                "#dogloveandwar",
+                "#love&war",
+                "#love&warsongs",
+                "#Loveandwarsongs"
+            ],
+            "description": "Get ready to groove to “Do You Love Me Like A Dog” featuring Alia Bhatt and Vicky Kaushal.",
+            "channel_title": "Saregama Music"
+        },
+        {
+            "title": "Garten of Banban: Last Ticket to the Abyss - Official Trailer",
+            "video_url": "https://www.youtube.com/watch?v=s9sGcpSH1SI",
+            "thumbnail": "https://i.ytimg.com/vi/s9sGcpSH1SI/hqdefault.jpg",
+            "views": "263 234",
+            "likes": "26 182",
+            "hashtags": [
+                "#gartenofbanbanending",
+                "#poppyplaytime",
+                "#gartenofbanbangameplay",
+                "#gartenofbanbangame",
+                "#gartenofbanban",
+                "#gartenofbanbantrailer",
+                "#gartenofbanbanteaser",
+                "#gardenofbanban"
+            ],
+            "description": "*WISHLIST NOW ON STEAM:*",
+            "channel_title": "Euphoric Brothers"
+        },
+        {
+            "title": "FIRST BRAWL TALK OF 2027!",
+            "video_url": "https://www.youtube.com/watch?v=Ith_3fpEqHk",
+            "thumbnail": "https://i.ytimg.com/vi/Ith_3fpEqHk/hqdefault.jpg",
+            "views": "1 323 280",
+            "likes": "119 822",
+            "hashtags": [
+                "#brawlstars",
+                "#mobilegame",
+                "#mobilestrategygame",
+                "#mobilerpg",
+                "#mobilebattleroyale",
+                "#battleroyale",
+                "#supercellgame",
+                "#newupdate"
+            ],
+            "description": "CLAIM YOUR FREEBIE: https://link.brawlstars.com/voucher/6ad1ea18-8836-451e-99a2-34d2ed943d27",
+            "channel_title": "Brawl Stars"
+        },
         {
             "title": "Rap Up 2026",
             "video_url": "https://www.youtube.com/watch?v=0ng5sW5To04",
             "thumbnail": "https://i.ytimg.com/vi/0ng5sW5To04/hqdefault.jpg",
-            "views": "317 144",
-            "likes": "15 579",
+            "views": "394 875",
+            "likes": "18 639",
             "hashtags": [
                 "#UncleMurda",
                 "#RapUp2026"
@@ -18,8 +75,8 @@
             "title": "Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+",
             "video_url": "https://www.youtube.com/watch?v=fxsU7IsaJm0",
             "thumbnail": "https://i.ytimg.com/vi/fxsU7IsaJm0/hqdefault.jpg",
-            "views": "2 996 571",
-            "likes": "60 771",
+            "views": "3 318 571",
+            "likes": "64 665",
             "hashtags": [
                 "#TrendingUS",
                 "#Viral",
@@ -29,11 +86,62 @@
             "channel_title": "Star Wars"
         },
         {
+            "title": "🔴LIVE | ESCAPE FROM BUNGUS | CLOAKZY X JOHN | NEW MAP/NEW BOSS | NEW YEAR NEW PEANUT | #BUNGULATE",
+            "video_url": "https://www.youtube.com/watch?v=yga38WaQ0-M",
+            "thumbnail": "https://i.ytimg.com/vi/yga38WaQ0-M/hqdefault.jpg",
+            "views": "1 260 519",
+            "likes": "11 150",
+            "hashtags": [
+                "#funny",
+                "#gaming"
+            ],
+            "description": "",
+            "channel_title": "TheBurntPeanut"
+        },
+        {
+            "title": "Lee Know \"Phone Me (Feat. PENOMECO)\" M/V Teaser",
+            "video_url": "https://www.youtube.com/watch?v=f7pMLNFkZTg",
+            "thumbnail": "https://i.ytimg.com/vi/f7pMLNFkZTg/hqdefault.jpg",
+            "views": "580 688",
+            "likes": "118 299",
+            "hashtags": [
+                "#JYPEntertainment",
+                "#JYP",
+                "#StrayKids",
+                "#스트레이키즈",
+                "#SKZ",
+                "#스키즈",
+                "#방찬",
+                "#BANGCHAN"
+            ],
+            "description": "리노 (Lee Know) \"Phone Me (Feat. PENOMECO)\" M/V Teaser",
+            "channel_title": "JYP Entertainment"
+        },
+        {
+            "title": "I REACTED to Garten of Banban 9 Official Trailer (It’s Insane!)",
+            "video_url": "https://www.youtube.com/watch?v=iyO6mF5HeS4",
+            "thumbnail": "https://i.ytimg.com/vi/iyO6mF5HeS4/hqdefault.jpg",
+            "views": "45 169",
+            "likes": "2 354",
+            "hashtags": [
+                "#lasttickettotheabysstrailer",
+                "#gartenofbanban9leaks",
+                "#gartenofbanban",
+                "#gardenofbanbangameplay",
+                "#gartenofbanban9trailer",
+                "#gartenofbanbanupdate",
+                "#gartenofbanban9releasedate",
+                "#lasttickettotheabyss"
+            ],
+            "description": "Garten of Banban: Last Ticket to the Abyss - Official TRAILER finally dropped, when do you think Garten of Banban 9 will actually come out now in 2027?",
+            "channel_title": "Thinknoodles"
+        },
+        {
             "title": "RIDING THE MOON | Moon Sweepers - Part 2",
             "video_url": "https://www.youtube.com/watch?v=-Hq69UW8nBc",
             "thumbnail": "https://i.ytimg.com/vi/-Hq69UW8nBc/hqdefault.jpg",
-            "views": "681 012",
-            "likes": "26 871",
+            "views": "1 204 386",
+            "likes": "39 280",
             "hashtags": [
                 "#markiplier",
                 "#muyskerm",
@@ -48,112 +156,11 @@
             "channel_title": "Markiplier"
         },
         {
-            "title": "SPIRIT Pre-Teaser (Telugu): Rendu Hrudayalu | Prabhas, Triptii | Sandeep R Vanga |Bhushan K|Vishal M",
-            "video_url": "https://www.youtube.com/watch?v=oNDlHQ0JIcQ",
-            "thumbnail": "https://i.ytimg.com/vi/oNDlHQ0JIcQ/hqdefault.jpg",
-            "views": "21 596 425",
-            "likes": "504 274",
-            "hashtags": [
-                "#SPIRITPreTeaser",
-                "#SPIRITTeluguPreTeaser",
-                "#RenduHrudayalu",
-                "#Prabhas",
-                "#PrabhasSpiritMovie",
-                "#PrabhasNewMovie",
-                "#PrabhasUpcomingMovie",
-                "#PrabhasLatestMovie"
-            ],
-            "description": "PRESENTING PRE-TEASER (TELUGU):  RENDU HRUDAYALU FROM THE FILM SPIRIT STARRING PRABHAS, TRIPTII DIMRI, VIVEK OBEROI & KANCHANA",
-            "channel_title": "T-Series Telugu"
-        },
-        {
-            "title": "Ahsoka Season 2 Trailer Reaction and BREAKDOWN",
-            "video_url": "https://www.youtube.com/watch?v=7efluElb2sY",
-            "thumbnail": "https://i.ytimg.com/vi/7efluElb2sY/hqdefault.jpg",
-            "views": "103 812",
-            "likes": "3 170",
-            "hashtags": [
-                "#starwars",
-                "#starwarstheory",
-                "#anakinvsobiwan",
-                "#starwarsbreakdown",
-                "#anakinskywalker",
-                "#mandalorian",
-                "#darthvader",
-                "#vaderfanfilm"
-            ],
-            "description": "Just a few more weeks until Ahsoka Season 2. Here is my trailer reaction and breakdown. Ahsoka and Baylan Skoll are fighting on the same side, Anakin Skywalker is back, and Thrawn may have found a pow...",
-            "channel_title": "Star Wars Theory"
-        },
-        {
-            "title": "ROBLOX THATS NOT AUNTIE…",
-            "video_url": "https://www.youtube.com/watch?v=RoyE9AezTF4",
-            "thumbnail": "https://i.ytimg.com/vi/RoyE9AezTF4/hqdefault.jpg",
-            "views": "620 294",
-            "likes": "7 273",
-            "hashtags": [
-                "#TrendingUS",
-                "#Viral",
-                "#Shorts"
-            ],
-            "description": "Join My Roblox Group!",
-            "channel_title": "Techys"
-        },
-        {
-            "title": "Tony Camargo - El Año Viejo (Letra) | \"ay, yo no olvido al año viejo\"",
-            "video_url": "https://www.youtube.com/watch?v=EH3CO7DrpnI",
-            "thumbnail": "https://i.ytimg.com/vi/EH3CO7DrpnI/hqdefault.jpg",
-            "views": "2 518 244",
-            "likes": "7 614",
-            "hashtags": [
-                "#elañoviejotonycamargo",
-                "#elañoviejotonycamargoremasterizado",
-                "#elañoviejotonycamargokaraoke",
-                "#elañoviejotonycamargoinstrumental",
-                "#elañoviejotonycamargoletra",
-                "#elañoviejotonycamargovideooficial",
-                "#elañoviejotonycamargocumbia",
-                "#elañoviejotonycamargovideo"
-            ],
-            "description": "🗣️🎙️ | \"yo no olvido al año viejo, porque me ha dejado cosas muy buenas\"",
-            "channel_title": "jostland."
-        },
-        {
-            "title": "ANAKIN SKYWALKER & The Mortis Gods! Ahsoka Season 2 Trailer",
-            "video_url": "https://www.youtube.com/watch?v=6B40FrfQKXs",
-            "thumbnail": "https://i.ytimg.com/vi/6B40FrfQKXs/hqdefault.jpg",
-            "views": "56 988",
-            "likes": "1 266",
-            "hashtags": [
-                "#TrendingUS",
-                "#Viral",
-                "#Shorts"
-            ],
-            "description": "Happy New Year 2027! Anakin Skywalker & The Mortis Gods Return during the Ahsoka Season 2 Trailer. Ahsoka Season 2 Episode 1, What Happened To The Mortis Gods, Baylan Skoll, Thrawn's Master Plan & Sta...",
-            "channel_title": "Emergency Awesome"
-        },
-        {
-            "title": "CHESS SPEEDRUN FROM 100 to 2000 (Episode 1)",
-            "video_url": "https://www.youtube.com/watch?v=y2NsgsVaFic",
-            "thumbnail": "https://i.ytimg.com/vi/y2NsgsVaFic/hqdefault.jpg",
-            "views": "1 500 880",
-            "likes": "44 581",
-            "hashtags": [
-                "#gothamchess",
-                "#gothamchesslondon",
-                "#gothamchesscarokann",
-                "#gothamchessopenings",
-                "#gothamchessvienna"
-            ],
-            "description": "Want to SKYROCKET your chess elo? Try Chessly: https://www.chessly.com ",
-            "channel_title": "GothamChess"
-        },
-        {
             "title": "Fetty P Franklin x Trap Dickey - RIPPIN AND RUNNIN",
             "video_url": "https://www.youtube.com/watch?v=HIE5koojgeI",
             "thumbnail": "https://i.ytimg.com/vi/HIE5koojgeI/hqdefault.jpg",
-            "views": "104 751",
-            "likes": "5 022",
+            "views": "145 012",
+            "likes": "6 232",
             "hashtags": [
                 "#TrendingUS",
                 "#Viral",
